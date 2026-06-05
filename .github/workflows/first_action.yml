@@ -1,0 +1,27 @@
+# This is telling the name of Github action workflow
+name: "my first pipeline: hello world pipeline"
+
+# creating a trigger for push on main branch
+on:
+  push:
+    branches:
+      - main
+
+# creating jobs
+jobs:
+
+  # creating the first job name print_hello_world_job
+  print_hello_world_job:
+
+    # choosing git runner of ubuntu image.
+    runs-on: ubuntu-latest
+
+    # now creating steps inside our job
+    steps:
+      - name: "this step will print hello world from inside the runner in a pipeline"
+        run: echo "hello world from puneet"
+
+      - name: "this step will print Date"
+        run: date
+
+      
